@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Samuel Kefah | Media & Digital Communication Portfolio</title>
+
+<meta name="description" content="Samuel Kefah is a Media and Digital Communication student at Zetech University specializing in journalism, digital storytelling, branding, content creation, and media production.">
+
+<meta name="keywords" content="Samuel Kefah, media student Kenya, Zetech University, journalism, content creator, digital storytelling, portfolio, CV">
+
+<meta name="author" content="Samuel Kefah">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+/* ================= THEME ================= */
+:root{
+    --bg:#0b0b0b;
+    --text:#fff;
+    --card:#1a1a1a;
+    --accent:#00ff88;
+}
+
+.light-mode{
+    --bg:#f5f5f5;
+    --text:#111;
+    --card:#ffffff;
+    --accent:#007a4d;
+}
+
+/* ================= GLOBAL ================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+}
+
+/* ================= HERO ================= */
+.hero{
+    height:100vh;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    overflow:hidden;
+}
+
+.hero video{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%, -50%);
+    min-width:100%;
+    min-height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+    z-index:-1;
+}
+
+.content{
+    position:relative;
+    z-index:2;
+}
+
+.profile{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:3px solid var(--accent);
+    object-fit:cover;
+}
+
+.name{
+    font-size:2.5rem;
+    margin-top:10px;
+}
+
+.name span{ color:var(--accent); }
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 15px;
+    border:1px solid var(--accent);
+    color:var(--text);
+    text-decoration:none;
+    border-radius:6px;
+}
+
+/* ================= SECTIONS ================= */
+section{
+    padding:60px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:var(--accent);
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.card{
+    background:var(--card);
+    padding:20px;
+    border-radius:10px;
+}
+
+/* SKILLS */
+.skills span{
+    display:inline-block;
+    margin:5px;
+    padding:6px 10px;
+    border:1px solid var(--accent);
+    border-radius:20px;
+    font-size:13px;
+}
+
+/* ICONS */
+.icons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:18px;
+    margin-top:20px;
+}
+
+.icons a{
+    width:55px;
+    height:55px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border:1px solid var(--accent);
+    border-radius:50%;
+    font-size:20px;
+    color:var(--text);
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.icons a:hover{
+    background:var(--accent);
+    color:#000;
+    transform:scale(1.2);
+}
+
+/* CV */
+.cv-box{
+    background:var(--card);
+    padding:25px;
+    border-radius:10px;
+    line-height:1.7;
+}
+
+/* CONTACT FORM */
+form{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    max-width:600px;
+    margin:auto;
+}
+
+input, textarea{
+    padding:10px;
+    border:none;
+    outline:none;
+    border-radius:5px;
+}
+
+button{
+    padding:10px;
+    background:var(--accent);
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* TOGGLE */
+.toggle{
+    position:fixed;
+    top:15px;
+    right:15px;
+    background:var(--card);
+    border:1px solid var(--accent);
+    padding:10px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    opacity:0.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="toggle" onclick="document.body.classList.toggle('light-mode')">🌓</div>
+
+<!-- HERO -->
+<div class="hero">
+
+    <video autoplay muted loop playsinline>
+        <source src="assets/background.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="content">
+
+        <img src="assets/profile.jpg" class="profile">
+
+        <div class="name">Samuel <span>Kefah</span></div>
+
+        <p>Media & Digital Communication Student | Storyteller | Content Creator</p>
+
+        <a class="btn" href="https://wa.me/254748601628">Hire Me on WhatsApp</a>
+
+    </div>
+
+</div>
+
+<!-- ABOUT -->
+<section>
+<h2>About Me</h2>
+<p>
+I am Samuel Kefah, a Media and Digital Communication student at Zetech University.
+I am passionate about journalism, storytelling, branding, digital media production, and communication strategy.
+I aim to use media as a tool to inform, educate, influence, and inspire audiences globally.
+</p>
+</section>
+
+<!-- PASSIONS -->
+<section>
+<h2>Passions</h2>
+
+<div class="grid">
+<div class="card">Digital Journalism</div>
+<div class="card">Storytelling</div>
+<div class="card">Video Production</div>
+<div class="card">Photography</div>
+<div class="card">Brand Communication</div>
+<div class="card">Social Media Strategy</div>
+</div>
+
+</section>
+
+<!-- SKILLS -->
+<section>
+<h2>Skills</h2>
+
+<div class="skills">
+<span>News Writing</span>
+<span>Feature Writing</span>
+<span>Script Writing</span>
+<span>Content Creation</span>
+<span>Digital Storytelling</span>
+<span>Media Research</span>
+<span>Public Relations</span>
+<span>Advertising</span>
+<span>Branding</span>
+<span>Social Media Management</span>
+<span>Video Editing</span>
+<span>Photography</span>
+<span>Graphic Design</span>
+<span>Adobe Premiere Pro</span>
+<span>Adobe Photoshop</span>
+<span>Interviewing</span>
+<span>Broadcasting</span>
+<span>Copywriting</span>
+<span>Media Ethics</span>
+<span>Audience Analysis</span>
+<span>Digital Marketing</span>
+</div>
+
+</section>
+
+<!-- CV -->
+<section>
+<h2>Curriculum Vitae</h2>
+
+<div class="cv-box">
+
+<p><b>Name:</b> Samuel Kefah</p>
+<p><b>Phone:</b> 0748601628</p>
+<p><b>Email:</b> kefahsamuel495@gmail.com</p>
+<p><b>Course:</b> Media & Digital Communication</p>
+<p><b>Institution:</b> Zetech University</p>
+
+<br>
+
+<p>
+Professional Media Student with strong interest in digital storytelling, journalism, branding, and content creation. Seeking opportunities in media production and communication industries.
+</p>
+
+</div>
+
+<br>
+
+<div style="text-align:center;">
+<a class="btn" href="assets/cv.pdf" download>Download CV (PDF)</a>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section>
+<h2>Contact</h2>
+
+<form action="https://formsubmit.co/kefahsamuel495@gmail.com" method="POST">
+
+<input type="text" name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<textarea name="message" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<div class="icons">
+
+<a href="mailto:kefahsamuel495@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+<a href="tel:0748601628"><i class="fa-solid fa-phone"></i></a>
+<a href="https://wa.me/254748601628"><i class="fa-brands fa-whatsapp"></i></a>
+<a href="https://x.com/Nifty_254"><i class="fa-brands fa-x-twitter"></i></a>
+<a href="https://tiktok.com/@kefah_gamer_"><i class="fa-brands fa-tiktok"></i></a>
+<a href="https://www.instagram.com/etoo_1111?igsh=MTY2NDllOHdwZDlyYQ=="><i class="fa-brands fa-instagram"></i></a>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Samuel Kefah | Media & Digital Communication Portfolio
+</footer>
+
+</body>
+</html>
